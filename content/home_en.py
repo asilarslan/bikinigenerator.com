@@ -16,11 +16,11 @@ HOME = dict(
          "Fashion Try On shows how the style and color look on you."),
     compat="Free to download · in-app purchases · iPhone & iPad (iOS {min_os}+)",
     qr="Scan with your phone camera to get the app",
-    ex_h2="How the try-on works: real results from the app",
-    ex_lead=("Your photo + a clothing photo = a preview of you wearing it. These three summer looks are real results, "
-             "exactly as the app shows them. For swimwear you do the same with the swimsuit's product photo."),
+    ex_h2="How the try-on works",
+    ex_lead=("Your photo + a clothing photo = a style preview. The bikini example shows the three-image flow; "
+             "the blouse and yellow top are results from the app."),
     ex_labels=("Your photo", "Clothing", "Result"),
-    ex=[("ex1", "Red tiered sundress"), ("ex2", "Floral print blouse"), ("ex3", "Yellow floral puff-sleeve top")],
+    ex=[("ex1", "Red gingham bikini"), ("ex2", "Floral print blouse"), ("ex3", "Yellow floral puff-sleeve top")],
     k1_h2="Swimsuit styles", k1_lead="Bikinis, one-pieces, tankinis, swim dresses and trunks: who each style suits, how it supports and what to check before you buy.",
     k2_h2="Fit & color guides", k2_lead="Measure yourself, pick colors you love and choose fabrics that last.",
     k3_h2="Beach guides",

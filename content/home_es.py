@@ -16,11 +16,11 @@ HOME = dict(
          "tienda y Fashion Try On te muestra con él puesto en segundos. Así eliges estilo y color con calma."),
     compat="Descarga gratis · compras dentro de la app · iPhone y iPad (iOS {min_os}+) · app en inglés",
     qr="Escanea con la cámara del móvil para descargar la app",
-    ex_h2="Cómo funciona el probador: resultados reales de la app",
-    ex_lead=("Tu foto + la foto de una prenda = tu nuevo look. Estos ejemplos son prendas de verano (no bañadores) y se "
-             "muestran tal cual salen en la app; con un bikini funciona igual: subes la foto del producto en el paso 2."),
+    ex_h2="Cómo funciona el probador",
+    ex_lead=("Tu foto + la foto de una prenda = una vista previa del look. El ejemplo del bikini muestra las tres imágenes; "
+             "la blusa y el top amarillo son resultados de la app."),
     ex_labels=("Tu foto", "Prenda", "Resultado"),
-    ex=[("ex1", "Vestido rojo de volantes"), ("ex2", "Blusa de estampado floral"), ("ex3", "Top amarillo floral con manga abullonada")],
+    ex=[("ex1", "Bikini de cuadros rojos"), ("ex2", "Blusa de estampado floral"), ("ex3", "Top amarillo floral con manga abullonada")],
     k1_h2="Estilos de bañador y bikini",
     k1_lead="Tipos de bikini y bañador explicados: a quién favorecen, cuánta sujeción dan y qué mirar antes de comprar.",
     k2_h2="Guía de talla y color",

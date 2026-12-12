@@ -15,11 +15,11 @@ HOME = dict(
          "Shop, und Fashion Try On zeigt dir in Sekunden, wie Schnitt und Farbe an dir wirken."),
     compat="Kostenloser Download · In-App-Käufe · iPhone & iPad (iOS {min_os}+) · App auf Englisch",
     qr="Mit der Handykamera scannen und App laden",
-    ex_h2="So funktioniert die Anprobe: echte Ergebnisse aus der App",
-    ex_lead=("Dein Foto + ein Kleidungsfoto = dein neuer Look. Diese drei echten Beispiele zeigen Sommerkleidung, genau so, wie "
-             "die App sie ausgibt. Bademode funktioniert genauso: Du lädst einfach das Produktfoto hoch."),
+    ex_h2="So funktioniert die Anprobe",
+    ex_lead=("Dein Foto + ein Kleidungsfoto = eine Stilvorschau. Das Bikini-Beispiel zeigt den Ablauf in drei Bildern; "
+             "die Bluse und das gelbe Top sind Ergebnisse aus der App."),
     ex_labels=("Dein Foto", "Kleidung", "Ergebnis"),
-    ex=[("ex1", "Rotes Stufenkleid"), ("ex2", "Bluse mit Blumenmuster"), ("ex3", "Gelbes Blumentop mit Puffärmeln")],
+    ex=[("ex1", "Rot karierter Bikini"), ("ex2", "Bluse mit Blumenmuster"), ("ex3", "Gelbes Blumentop mit Puffärmeln")],
     k1_h2="Bademode-Arten", k1_lead="Triangel, Bandeau, Neckholder, Badeanzug und mehr: was jeder Schnitt kann und worauf du beim Kauf achtest.",
     k2_h2="Passform & Farbe", k2_lead="Figurtyp, Hautton, richtig Maß nehmen und Stoffe, damit deine Bademode sitzt und lange hält.",
     k3_h2="Strand-Ratgeber",

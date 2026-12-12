@@ -17,11 +17,11 @@ HOME = dict(
          "quelle que soit la boutique, et Fashion Try On vous montre en train de le porter, en quelques secondes."),
     compat="Téléchargement gratuit · achats intégrés · iPhone et iPad (iOS {min_os}+) · app en anglais",
     qr="Scannez avec l’appareil photo de votre téléphone pour obtenir l’app",
-    ex_h2="Comment fonctionne l’essayage : de vrais résultats de l’app",
-    ex_lead=("Votre photo + la photo d’un vêtement = votre nouvelle tenue. Ces trois exemples sont des vêtements d’été, pas des "
-             "maillots, mais le principe est exactement le même avec la photo produit d’un bikini. Résultats tels que l’app les affiche."),
+    ex_h2="Comment fonctionne l’essayage",
+    ex_lead=("Votre photo + la photo d’un vêtement = un aperçu du look. L’exemple du bikini montre les trois images ; "
+             "la blouse et le haut jaune sont des résultats de l’app."),
     ex_labels=("Votre photo", "Vêtement", "Résultat"),
-    ex=[("ex1", "Robe d’été rouge à volants"), ("ex2", "Blouse à imprimé fleuri"), ("ex3", "Haut jaune fleuri à manches bouffantes")],
+    ex=[("ex1", "Bikini à carreaux rouges"), ("ex2", "Blouse à imprimé fleuri"), ("ex3", "Haut jaune fleuri à manches bouffantes")],
     k1_h2="Les styles de maillots de bain", k1_lead="Triangle, bandeau, une-pièce, tankini, short de bain : à qui chaque coupe convient, quel maintien attendre et quoi vérifier avant d’acheter.",
     k2_h2="Coupe, taille et couleur", k2_lead="Choisir un maillot selon votre morphologie et votre carnation, prendre vos mesures et faire durer le tissu.",
     k3_h2="Guides plage",
