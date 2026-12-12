@@ -480,6 +480,20 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .sw i { width: 24px; height: 24px; }
 @media (max-width: 560px) { .cbig { width: 70px; flex-basis: 70px; height: 110px; } }
 .ucards .emo { width: 56px; height: 56px; flex: 0 0 56px; border-radius: 12px; display: grid; place-items: center; font-size: 1.8rem; background: linear-gradient(135deg, #e0f2fe, #ffedd5); }
+
+.showcase { background: linear-gradient(180deg, #fffaf5, #fff); }
+.showcase-flow { display: flex; align-items: center; gap: 14px; }
+.showcase-card { flex: 1 1 0; min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 30px rgba(17,24,39,.07); }
+.showcase-card img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.showcase-card:nth-of-type(2) img { object-fit: contain; background: #fffaf5; }
+.showcase-card figcaption { padding: 12px 16px; font-weight: 700; }
+.showcase-operator { flex: 0 0 auto; color: var(--brand); font-size: 2rem; font-weight: 800; }
+.showcase-note { color: var(--muted); font-size: .85rem; margin-top: 16px; }
+@media (max-width: 700px) {
+  .showcase-flow { flex-direction: column; gap: 8px; }
+  .showcase-card { flex: none; width: min(100%, 390px); }
+  .showcase-operator { line-height: 1; }
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Fashion Try On", "operatingSystem": "iOS 17.6 or later", "applicationCategory": "LifestyleApplication", "url": "https://bikinigenerator.com/es/", "downloadUrl": "https://apps.apple.com/app/id6749896626", "image": "https://bikinigenerator.com/assets/img/icon-512.png", "screenshot": ["https://bikinigenerator.com/assets/img/screen-1.webp", "https://bikinigenerator.com/assets/img/screen-2.webp", "https://bikinigenerator.com/assets/img/screen-3.webp"], "softwareVersion": "1.8", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo me pruebo un bikini con Fashion Try On?", "acceptedAnswer": {"@type": "Answer", "text": "Sube una foto tuya de cuerpo entero en el paso 1. En el paso 2 toca \"Upload\" y añade la foto de producto del bikini o bañador. Elige \"Female\", \"Male\" o \"None\" y toca \"Try On Outfit\". La IA genera una imagen tuya con esa prenda."}}, {"@type": "Question", "name": "¿Puedo probarme un bañador de cualquier tienda?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Guarda la foto de producto de la tienda online y súbela con \"Upload\" en el paso 2. Funcionan mejor las fotos claras de la prenda sobre fondo liso o puesta en una modelo."}}, {"@type": "Question", "name": "¿La app tiene una sección de bañadores?", "acceptedAnswer": {"@type": "Answer", "text": "No. La colección integrada incluye categorías como Shirts, Dresses, Jackets y Pants, pero no bañadores. Para un bikini o bañador, sube la foto del producto."}}, {"@type": "Question", "name": "¿Me dice si la talla me quedará bien?", "acceptedAnswer": {"@type": "Answer", "text": "No. El resultado muestra cómo te quedan el estilo y el color, no el ajuste ni la sujeción de una talla concreta. Mírate con nuestra tabla de tallas y la guía de tallas de la marca."}}, {"@type": "Question", "name": "¿Puedo usar la foto de otra persona?", "acceptedAnswer": {"@type": "Answer", "text": "Solo si es un adulto que ha dado su permiso. Usa tu propia foto o la de un adulto que esté de acuerdo, y nunca fotos de menores."}}, {"@type": "Question", "name": "¿Fashion Try On es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "La app se descarga gratis e incluye 1 prueba gratis; hay compras dentro de la app para hacer más. Consulta las opciones actuales en la ficha del App Store."}}, {"@type": "Question", "name": "¿Está disponible para Android?", "acceptedAnswer": {"@type": "Answer", "text": "Por ahora no. Fashion Try On está en el App Store para iPhone y iPad. La tabla de tallas, el test y las guías de esta web funcionan en cualquier dispositivo."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Bikini Generator", "url": "https://bikinigenerator.com/es/", "inLanguage": "es"}</script>
 </head>
@@ -507,6 +521,18 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 <figure class="ft-a"><img src="/assets/img/ex1-person.webp" alt="Tu foto" width="377" height="476" fetchpriority="high"><figcaption>Tu foto</figcaption></figure>
 <figure class="ft-b"><img src="/assets/img/ex1-result.webp" alt="Resultado: Vestido rojo de volantes" width="887" height="1042" fetchpriority="high"><figcaption>Resultado</figcaption></figure>
 </div></div>
+</div></section>
+
+<section class="showcase"><div class="wrap">
+<h2>Un look de bikini en tres imágenes</h2><p class="lead">Un retrato en la playa, un bikini de cuadros rojos y la vista final del look.</p>
+<div class="showcase-flow"><figure class="showcase-card">
+<img src="/assets/img/bikini-look-15-original.webp" alt="Mujer adulta con camisa blanca y pantalones cortos verdes en la playa" width="1024" height="1536" loading="lazy" decoding="async">
+<figcaption>Original</figcaption></figure><span class="showcase-operator" aria-hidden="true">+</span><figure class="showcase-card">
+<img src="/assets/img/bikini-look-15-bikini.webp" alt="Bikini de cuadros rojos y marfil como imagen de producto" width="1024" height="1536" loading="lazy" decoding="async">
+<figcaption>Bikini</figcaption></figure><span class="showcase-operator" aria-hidden="true">=</span><figure class="showcase-card">
+<img src="/assets/img/bikini-look-15-result.webp" alt="La misma mujer en la playa con el bikini de cuadros rojos" width="1024" height="1536" loading="lazy" decoding="async">
+<figcaption>Vista previa</figcaption></figure></div>
+<p class="showcase-note">Ejemplo ilustrativo de estilo. Los resultados de la app pueden variar.</p>
 </div></section>
 
 <section class="alt"><div class="wrap">

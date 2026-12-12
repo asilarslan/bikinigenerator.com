@@ -134,6 +134,18 @@ def ex_gallery(lang):
     return f'<div class="exgrid">{"".join(out)}</div>'
 
 
+def bikini_showcase(lang):
+    t = HOME[lang]
+    images = ("original", "bikini", "result")
+    cards = []
+    for i, image in enumerate(images):
+        cards.append(f'''<figure class="showcase-card">
+<img src="/assets/img/bikini-look-15-{image}.webp" alt="{esc(t['showcase_alt'][i])}" width="1024" height="1536" loading="lazy" decoding="async">
+<figcaption>{esc(t['showcase_labels'][i])}</figcaption></figure>''')
+    return (f'<div class="showcase-flow">{cards[0]}<span class="showcase-operator" aria-hidden="true">+</span>'
+            f'{cards[1]}<span class="showcase-operator" aria-hidden="true">=</span>{cards[2]}</div>')
+
+
 def of_kind(lang, kind):
     return [p["key"] for p in PAGES[lang] if p["kind"] == kind]
 
@@ -202,7 +214,7 @@ def ld(obj):
 
 
 def page(lang, title, desc, path, body, *, alternates=None, jsonld=(), preload="", scripts=(), og_type="website",
-         robots="index, follow, max-image-preview:large", image=None):
+         robots="index, follow, max-image-preview:large", image=None, additional_css=""):
     t = HOME[lang]
     url = SITE + path
     alt = ""
@@ -239,7 +251,7 @@ def page(lang, title, desc, path, body, *, alternates=None, jsonld=(), preload="
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
 <link rel="manifest" href="/manifest.json">
 {preload}
-<style>{read('assets/site.css')}</style>
+<style>{read('assets/site.css') + additional_css}</style>
 {''.join(ld(j) for j in jsonld)}
 </head>
 <body>
@@ -310,6 +322,12 @@ def build_home(lang, app):
 </div></div>
 </div></section>
 
+<section class="showcase"><div class="wrap">
+<h2>{esc(t['showcase_h2'])}</h2><p class="lead">{esc(t['showcase_lead'])}</p>
+{bikini_showcase(lang)}
+<p class="showcase-note">{esc(t['showcase_note'])}</p>
+</div></section>
+
 <section class="alt"><div class="wrap">
 <h2>{esc(t['ex_h2'])}</h2><p class="lead">{esc(t['ex_lead'])}</p>
 {ex_gallery(lang)}
@@ -357,7 +375,8 @@ def build_home(lang, app):
                "url": SITE + home_path(lang), "inLanguage": lang}]
     write("index.html" if lang == "en" else f"{lang}/index.html",
           page(lang, t["title"], t["desc"], home_path(lang), body, alternates=alts, jsonld=jsonld,
-               preload='<link rel="preload" as="image" href="/assets/img/ex1-result.webp" fetchpriority="high">'))
+               preload='<link rel="preload" as="image" href="/assets/img/ex1-result.webp" fetchpriority="high">',
+               additional_css=read('assets/showcase.css')))
 
 
 def article_page(lang, *, path, title, desc, h1, intro, top, body_html, faq, alts, trail, related_html="",

@@ -15,6 +15,13 @@ HOME = dict(
          "Shop, und Fashion Try On zeigt dir in Sekunden, wie Schnitt und Farbe an dir wirken."),
     compat="Kostenloser Download · In-App-Käufe · iPhone & iPad (iOS {min_os}+) · App auf Englisch",
     qr="Mit der Handykamera scannen und App laden",
+    showcase_h2="Ein Bikini-Look in drei Bildern",
+    showcase_lead="Ein Strandporträt, ein rot karierter Bikini und die fertige Stilvorschau.",
+    showcase_labels=("Original", "Bikini", "Vorschau"),
+    showcase_alt=("Erwachsene Frau mit weißem Hemd und salbeigrüner Shorts am Strand",
+                  "Rot-weiß karierter Bikini als einzelnes Produktbild",
+                  "Dieselbe Frau am Strand trägt den rot karierten Bikini"),
+    showcase_note="Illustratives Stilbeispiel. Ergebnisse in der App können abweichen.",
     ex_h2="So funktioniert die Anprobe: echte Ergebnisse aus der App",
     ex_lead=("Dein Foto + ein Kleidungsfoto = dein neuer Look. Diese drei echten Beispiele zeigen Sommerkleidung, genau so, wie "
              "die App sie ausgibt. Bademode funktioniert genauso: Du lädst einfach das Produktfoto hoch."),

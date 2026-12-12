@@ -16,6 +16,13 @@ HOME = dict(
          "Fashion Try On shows how the style and color look on you."),
     compat="Free to download · in-app purchases · iPhone & iPad (iOS {min_os}+)",
     qr="Scan with your phone camera to get the app",
+    showcase_h2="One bikini look, three images",
+    showcase_lead="A beach portrait, a red gingham bikini, and the finished style preview.",
+    showcase_labels=("Original", "Bikini", "Preview"),
+    showcase_alt=("Adult woman in a white shirt and sage shorts at the beach",
+                  "Red and ivory gingham bikini shown on its own",
+                  "The same woman at the beach wearing the red gingham bikini"),
+    showcase_note="Illustrative styling example. App results may vary.",
     ex_h2="How the try-on works: real results from the app",
     ex_lead=("Your photo + a clothing photo = a preview of you wearing it. These three summer looks are real results, "
              "exactly as the app shows them. For swimwear you do the same with the swimsuit's product photo."),
