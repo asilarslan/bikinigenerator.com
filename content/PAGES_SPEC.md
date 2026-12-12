@@ -22,8 +22,8 @@ bikinigenerator.com, with these differences:
 - hubs: k1 swimsuit styles hub, k2 fit & color guide hub, k3 beach guides hub, t1 swimwear size chart tool, t2 swimsuit finder quiz.
 - nav: k1 "Swimsuit styles", k2 "Fit & color", k3 "Beach guides", t1 "Size chart", get.
 - title/desc/h1/sub/eyebrow: "AI bikini & swimsuit try-on" angle (e.g. EN title "Bikini Generator: Try On Bikinis & Swimsuits on Your Photo with AI").
-- ex_h2/ex_lead/ex_labels/ex: the first image triplet is an illustrative red gingham bikini look; the floral blouse and yellow
-  floral top are real app results. Keep the descriptions accurate without presenting the bikini triplet as an app output.
+- ex_h2/ex_lead/ex_labels/ex: the three image triplets are illustrative bikini looks from dataset sets 13, 14, and 15,
+  displayed in creation order. Keep the descriptions accurate without presenting them as app outputs.
 - t1 (size chart) dict: same keys as the template's t1 (title, desc, h1, intro, cat, sys, size, cats, table, note, body, faq)
   but cats has EXACT keys: women ("Women's swimsuits & bikinis"), men_trunks ("Men's swim trunks"); body (350-500 words)
   about measuring for swimwear (bust, underbust, waist, hips, torso length for one-pieces), mix-and-match bikini sizes; faq 3-4.
