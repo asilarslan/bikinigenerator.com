@@ -17,13 +17,6 @@ HOME = dict(
          "quelle que soit la boutique, et Fashion Try On vous montre en train de le porter, en quelques secondes."),
     compat="Téléchargement gratuit · achats intégrés · iPhone et iPad (iOS {min_os}+) · app en anglais",
     qr="Scannez avec l’appareil photo de votre téléphone pour obtenir l’app",
-    showcase_h2="Un look bikini en trois images",
-    showcase_lead="Un portrait sur la plage, un bikini à carreaux rouges et l’aperçu du look final.",
-    showcase_labels=("Original", "Bikini", "Aperçu"),
-    showcase_alt=("Femme adulte en chemise blanche et short vert sauge sur la plage",
-                  "Bikini à carreaux rouges et ivoire présenté seul",
-                  "La même femme sur la plage porte le bikini à carreaux rouges"),
-    showcase_note="Exemple illustratif de style. Les résultats de l’app peuvent varier.",
     ex_h2="Comment fonctionne l’essayage : de vrais résultats de l’app",
     ex_lead=("Votre photo + la photo d’un vêtement = votre nouvelle tenue. Ces trois exemples sont des vêtements d’été, pas des "
              "maillots, mais le principe est exactement le même avec la photo produit d’un bikini. Résultats tels que l’app les affiche."),

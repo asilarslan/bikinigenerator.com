@@ -480,20 +480,6 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 .sw i { width: 24px; height: 24px; }
 @media (max-width: 560px) { .cbig { width: 70px; flex-basis: 70px; height: 110px; } }
 .ucards .emo { width: 56px; height: 56px; flex: 0 0 56px; border-radius: 12px; display: grid; place-items: center; font-size: 1.8rem; background: linear-gradient(135deg, #e0f2fe, #ffedd5); }
-
-.showcase { background: linear-gradient(180deg, #fffaf5, #fff); }
-.showcase-flow { display: flex; align-items: center; gap: 14px; }
-.showcase-card { flex: 1 1 0; min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 30px rgba(17,24,39,.07); }
-.showcase-card img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
-.showcase-card:nth-of-type(2) img { object-fit: contain; background: #fffaf5; }
-.showcase-card figcaption { padding: 12px 16px; font-weight: 700; }
-.showcase-operator { flex: 0 0 auto; color: var(--brand); font-size: 2rem; font-weight: 800; }
-.showcase-note { color: var(--muted); font-size: .85rem; margin-top: 16px; }
-@media (max-width: 700px) {
-  .showcase-flow { flex-direction: column; gap: 8px; }
-  .showcase-card { flex: none; width: min(100%, 390px); }
-  .showcase-operator { line-height: 1; }
-}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Fashion Try On", "operatingSystem": "iOS 17.6 or later", "applicationCategory": "LifestyleApplication", "url": "https://bikinigenerator.com/de/", "downloadUrl": "https://apps.apple.com/app/id6749896626", "image": "https://bikinigenerator.com/assets/img/icon-512.png", "screenshot": ["https://bikinigenerator.com/assets/img/screen-1.webp", "https://bikinigenerator.com/assets/img/screen-2.webp", "https://bikinigenerator.com/assets/img/screen-3.webp"], "softwareVersion": "1.8", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie funktioniert die Bikini-Anprobe mit Fashion Try On?", "acceptedAnswer": {"@type": "Answer", "text": "Lade in Schritt 1 ein Ganzkörperfoto von dir hoch, tippe in Schritt 2 auf „Upload“ und wähle das Produktfoto des Bikinis oder Badeanzugs, wähle in Schritt 3 Female, Male oder None und tippe auf „Try On Outfit“. Die KI erzeugt ein Bild von dir mit dieser Bademode."}}, {"@type": "Question", "name": "Kann ich Bademode aus jedem Onlineshop anprobieren?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Speichere das Produktfoto aus dem Shop und lade es in Schritt 2 über „Upload“ hoch. Am besten funktionieren klare Bilder, auf denen das Teil vollständig von vorn zu sehen ist."}}, {"@type": "Question", "name": "Gibt es in der App eine eigene Bademode-Kategorie?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die integrierte Kollektion enthält zum Beispiel Shirts, Dresses, Jackets und Pants. Für Bikinis und Badeanzüge lädst du das Produktfoto selbst hoch."}}, {"@type": "Question", "name": "Zeigt die App, ob die Größe passt oder der Bikini Halt gibt?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Das Ergebnis ist eine KI-Vorschau von Schnitt und Farbe, keine Aussage über Passform oder Halt. Prüfe dafür die Größentabelle der Marke; unsere Bademode-Größentabelle hilft beim Maßnehmen."}}, {"@type": "Question", "name": "Wessen Fotos darf ich verwenden?", "acceptedAnswer": {"@type": "Answer", "text": "Nur Fotos von dir selbst oder von Erwachsenen, die ausdrücklich zugestimmt haben. Lade niemals Fotos von Minderjährigen oder von Personen ohne deren Einverständnis hoch."}}, {"@type": "Question", "name": "Ist Fashion Try On kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Der Download ist kostenlos, die Gratisversion enthält eine Anprobe, weitere gibt es per In-App-Kauf. Aktuelle Optionen findest du im App Store."}}, {"@type": "Question", "name": "Gibt es die App für Android?", "acceptedAnswer": {"@type": "Answer", "text": "Nein, Fashion Try On gibt es im App Store für iPhone und iPad. Größentabelle, Bikini-Finder und Ratgeber auf dieser Website funktionieren auf jedem Gerät."}}, {"@type": "Question", "name": "Ist die App auf Deutsch?", "acceptedAnswer": {"@type": "Answer", "text": "Die Oberfläche der App ist auf Englisch. Die Schritte sind kurz, und auf dieser Website erklären wir jede Beschriftung auf Deutsch."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Bikini Generator", "url": "https://bikinigenerator.com/de/", "inLanguage": "de"}</script>
 </head>
@@ -521,18 +507,6 @@ a.bgcard figcaption { background: #fff; color: var(--ink); }
 <figure class="ft-a"><img src="/assets/img/ex1-person.webp" alt="Dein Foto" width="377" height="476" fetchpriority="high"><figcaption>Dein Foto</figcaption></figure>
 <figure class="ft-b"><img src="/assets/img/ex1-result.webp" alt="Ergebnis: Rotes Stufenkleid" width="887" height="1042" fetchpriority="high"><figcaption>Ergebnis</figcaption></figure>
 </div></div>
-</div></section>
-
-<section class="showcase"><div class="wrap">
-<h2>Ein Bikini-Look in drei Bildern</h2><p class="lead">Ein Strandporträt, ein rot karierter Bikini und die fertige Stilvorschau.</p>
-<div class="showcase-flow"><figure class="showcase-card">
-<img src="/assets/img/bikini-look-15-original.webp" alt="Erwachsene Frau mit weißem Hemd und salbeigrüner Shorts am Strand" width="1024" height="1536" loading="lazy" decoding="async">
-<figcaption>Original</figcaption></figure><span class="showcase-operator" aria-hidden="true">+</span><figure class="showcase-card">
-<img src="/assets/img/bikini-look-15-bikini.webp" alt="Rot-weiß karierter Bikini als einzelnes Produktbild" width="1024" height="1536" loading="lazy" decoding="async">
-<figcaption>Bikini</figcaption></figure><span class="showcase-operator" aria-hidden="true">=</span><figure class="showcase-card">
-<img src="/assets/img/bikini-look-15-result.webp" alt="Dieselbe Frau am Strand trägt den rot karierten Bikini" width="1024" height="1536" loading="lazy" decoding="async">
-<figcaption>Vorschau</figcaption></figure></div>
-<p class="showcase-note">Illustratives Stilbeispiel. Ergebnisse in der App können abweichen.</p>
 </div></section>
 
 <section class="alt"><div class="wrap">
