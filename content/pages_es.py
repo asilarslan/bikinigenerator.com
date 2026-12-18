@@ -633,7 +633,7 @@ dict(key="how-ai-swimwear-try-on-works", kind="k3", lang="es", path="/es/playa/p
 <h2>Uso responsable</h2>
 <p>Usa solo tu propia foto o la de un adulto que haya dado su permiso. Nunca subas fotos de menores ni de personas que no lo sepan. El probador está pensado para que tú elijas tu ropa, no para crear imágenes de otras personas.</p>
 <h2>Los ejemplos de esta web</h2>
-<p>Los ejemplos de la página principal son resultados reales de la app con prendas de verano (un vestido, una blusa y un top). Con un bañador el proceso es el mismo: subes su foto de producto en el paso 2.</p>
+<p>Con un bañador el proceso es el mismo: subes su foto de producto en el paso 2.</p>
 <h2>Consejo final</h2>
 <p>Haz varias pruebas sobre la misma foto: así comparas modelos en las mismas condiciones de luz y postura, y la decisión es mucho más fácil.</p>""",
      faq=[("¿Necesito subir una foto en bañador?", "No. Basta con una foto de cuerpo entero con ropa ajustada, de pie y con buena luz."),
