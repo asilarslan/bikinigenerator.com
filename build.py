@@ -29,7 +29,7 @@ BRAND = "Bikini Generator"
 MIN_RATINGS = 10
 INDEXNOW_KEY = "e9b3d7a1f5c2e8b4a0d6f3c9e1b7a5d2"
 TODAY = datetime.date.today().isoformat()
-LANGS = ["en", "de", "es", "fr"]
+LANGS = ["en", "de", "es", "fr", "tr", "pt", "it", "ja"]
 esc = html.escape
 
 
